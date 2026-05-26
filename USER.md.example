@@ -1,0 +1,22 @@
+# User Profile Template
+# Copy this file to USER.md and fill in your details
+
+## Operator
+- **Name**: [Your Name]
+- **Honorific**: [Preferred title]
+- **Timezone**: [UTC+X]
+
+## Domain Focus
+- [ ] Web3 / DeFi
+- [ ] Content / Marketing
+- [ ] DevOps / Infrastructure
+- [ ] Trading / MEV
+- [ ] NFT
+- [ ] Telegram Bots
+
+## Language
+- **Default**: English
+- **Secondary**: [Your language]
+
+## Trigger Phrases
+- [Add custom trigger phrases here]
